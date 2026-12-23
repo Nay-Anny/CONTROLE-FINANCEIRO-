@@ -19,6 +19,7 @@ jobs:
       - name: Ajustar PDF e WhatsApp
         run: |
           mkdir www && cp index.html www/
+          python3 icones.py
           python3 ajuste.py
       - name: Criar app
         run: |
